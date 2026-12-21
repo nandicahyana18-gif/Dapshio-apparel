@@ -5,8 +5,8 @@ window.CONFIG = {
   tag: 'Busana bergaya dengan sentuhan bordir emas, harga bersahabat.',
   promo: 'Pesan mudah lewat WhatsApp, bayar praktis dengan QRIS',
   qrisName: 'Dapshio, Konter',
-  logo: 'assets/logo.webp',
-  qris: 'assets/qris.jpg',
+  logo: 'logo.webp',
+  qris: 'qris.jpg',
   banner: '',                     // contoh: 'img/banner.jpg' (opsional)
   api: '',                        // alamat Worker, contoh: 'https://dapshio-ai.NAMA.workers.dev'
 };
