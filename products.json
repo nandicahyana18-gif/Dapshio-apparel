@@ -1,0 +1,97 @@
+[
+  {
+    "id": "p1",
+    "n": "Kaos Oversize Polos",
+    "c": "Atasan",
+    "p": 79000,
+    "b": "Baru",
+    "s": "tee",
+    "col": "#d4a537",
+    "bg": "#f6ead0",
+    "z": {
+      "S": 5,
+      "M": 8,
+      "L": 6,
+      "XL": 2
+    },
+    "w": 250
+  },
+  {
+    "id": "p2",
+    "n": "Hoodie Fleece Tebal",
+    "c": "Pria",
+    "p": 169000,
+    "o": 199000,
+    "b": "Diskon",
+    "s": "hoodie",
+    "col": "#2f6b45",
+    "bg": "#d6e4da",
+    "z": {
+      "M": 4,
+      "L": 3,
+      "XL": 0
+    },
+    "w": 600
+  },
+  {
+    "id": "p3",
+    "n": "Gamis Syari Polos",
+    "c": "Dress & Gamis",
+    "p": 219000,
+    "b": "Baru",
+    "s": "dress",
+    "col": "#7a5c6e",
+    "bg": "#eadbe3",
+    "z": {
+      "M": 3,
+      "L": 2,
+      "XL": 1
+    },
+    "w": 400
+  },
+  {
+    "id": "p4",
+    "n": "Celana Kulot Crinkle",
+    "c": "Bawahan",
+    "p": 99000,
+    "s": "pants",
+    "col": "#2f3a4f",
+    "bg": "#d3d8e2",
+    "z": {
+      "All size": 10
+    },
+    "w": 350
+  },
+  {
+    "id": "p5",
+    "n": "Kemeja Flanel Kotak",
+    "c": "Pria",
+    "p": 149000,
+    "o": 189000,
+    "b": "Diskon",
+    "s": "tee",
+    "col": "#4a6b8a",
+    "bg": "#cfe0ec",
+    "z": {
+      "M": 2,
+      "L": 5,
+      "XL": 3
+    },
+    "w": 250
+  },
+  {
+    "id": "p6",
+    "n": "Kaos Anak Karakter",
+    "c": "Anak",
+    "p": 59000,
+    "s": "tee",
+    "col": "#4aa8c9",
+    "bg": "#d8eef6",
+    "z": {
+      "2-3 th": 6,
+      "4-5 th": 0,
+      "6-7 th": 4
+    },
+    "w": 250
+  }
+]
