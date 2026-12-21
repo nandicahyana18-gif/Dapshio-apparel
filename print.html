@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cetak – Dapshio Apparel</title>
+<style id="pg"></style>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9e9e9;font:12px/1.45 Roboto,Arial,sans-serif;color:#111}
+.no{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 14px;background:#0f5c2e;color:#fff;position:sticky;top:0}
+.no button,.no a{background:#d4a537;color:#2a1d00;border:0;padding:8px 14px;font:700 12px Arial;text-decoration:none;cursor:pointer}.no a.on{outline:2px solid #fff}
+#sheet{background:#fff;margin:14px auto;padding:14px;box-shadow:0 4px 18px rgba(0,0,0,.2)}
+.struk{width:76mm}.label{width:100mm;min-height:148mm}.bukti{width:148mm}
+.c{text-align:center}.r{display:flex;justify-content:space-between;gap:8px}hr{border:0;border-top:1px dashed #555;margin:8px 0}
+.logo{display:block;margin:0 auto 4px;width:38px}.big{font-size:15px;font-weight:700}
+.bx{border:1.5px solid #111;padding:6px 8px;margin-bottom:6px}.bx small{display:block;font-size:9px;letter-spacing:1px;color:#444}
+.resi{font:700 20px/1.2 "Courier New",monospace;text-align:center;border:2px solid #111;padding:8px;letter-spacing:2px;margin-bottom:6px}
+.stamp{display:inline-block;border:3px solid #0f5c2e;color:#0f5c2e;padding:4px 12px;font:700 16px Arial;transform:rotate(-6deg);margin:8px 0}.stamp.x{border-color:#b00;color:#b00}
+table{width:100%;border-collapse:collapse}td{padding:3px 0;vertical-align:top}.px{max-width:100%;max-height:90mm;border:1px solid #999;display:block;margin:6px 0}
+@media print{body{background:#fff}.no{display:none}#sheet{margin:0;padding:0;box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="no"><b>Cetak</b><button onclick="print()">Cetak sekarang</button><span id="tp"></span><span style="font-size:11px;opacity:.85">Pilih printer dan ukuran kertas di dialog cetak (struk 80 mm, label 100x150 mm, bukti A5).</span></div>
+<div id="sheet">Memuat...</div>
+<script src="config.js"></script>
+<script src="print.js"></script>
+</body>
+</html>
